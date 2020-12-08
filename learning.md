@@ -1,0 +1,2 @@
+# New
+A fun, exercise heavy approach to learning modern JavaScript from scratch! Beginner Friendly & Intermediate Brush Up. A rock solid understanding of JavaScript is essential for success, no matter which framework you use. This course will give you that..
